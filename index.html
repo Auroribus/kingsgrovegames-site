@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kingsgrove Games</title>
-  <meta name="description" content="Kingsgrove Games is a one-person game studio. Ballicade, a pong roguelite, is coming to Android, and Crestmarch, a turn-based tactics game, is in the making.">
+  <meta name="description" content="Kingsgrove Games is a one-person game studio. Ballicade, a brick breaker roguelike, is coming to Android, and Crestmarch, a turn-based tactics game, is in the making.">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="img/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -19,11 +19,15 @@
       <a href="contact.html">Contact</a>
     </nav>
   </header>
+  <nav class="games" aria-label="Games">
+    <a class="pill ballicade-pill" href="#ballicade"><img src="img/ballicade-icon.png" alt="" width="28" height="28">Ballicade</a>
+    <a class="pill crestmarch-pill" href="#crestmarch"><img src="img/crestmarch-icon.png" alt="" width="28" height="28">Crestmarch</a>
+  </nav>
 
   <main>
-    <section class="hero">
-      <p class="title">BALLICADE</p>
-      <p>A pong roguelite. Coming to Android.</p>
+    <section class="hero art" id="ballicade">
+      <img src="img/ballicade.webp" alt="Ballicade Rebound" width="1408" height="803">
+      <p>Brick breaker roguelike. Coming to Android.</p>
     </section>
 
     <p>
@@ -32,13 +36,19 @@
       a little broken.
     </p>
 
-    <ul class="points">
+    <div class="shots">
+      <figure><img src="img/ballicade-ember.webp" alt="Ballicade: burning enemies on a neon board" width="480" height="999" loading="lazy"><figcaption>Set them burning</figcaption></figure>
+      <figure><img src="img/ballicade-volt.webp" alt="Ballicade: lightning jumping between enemies" width="480" height="999" loading="lazy"><figcaption>Chain lightning</figcaption></figure>
+      <figure><img src="img/ballicade-boss.webp" alt="Ballicade: the Titan, a boss" width="480" height="999" loading="lazy"><figcaption>Beat the boss</figcaption></figure>
+    </div>
+
+    <ul class="facts">
       <li>Plays fully offline</li>
       <li>No ads</li>
-      <li>Made for one thumb on a phone</li>
+      <li>Made for one thumb</li>
     </ul>
 
-    <section class="hero scene">
+    <section class="hero scene" id="crestmarch">
       <div class="field">
         <div class="board" aria-hidden="true">
           <i class="unit archer"></i>
