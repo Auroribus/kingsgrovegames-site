@@ -9,6 +9,10 @@ from the root of `main`. Push to `main` and it's live within a minute or two.
 - `contact.html`: contact and the Impressum (German law, § 5 DDG).
   The pink `[...]` placeholders still need the real name, address and phone.
 - `img/logo.svg`, `img/icon.svg`, `favicon.ico`: the logo and the tab icon.
+- `style.css?v=...` in the three pages: change the value whenever `style.css`
+  changes, or returning visitors get the new page with the old styles for up
+  to 10 minutes (`shasum style.css | cut -c1-8`). A changed picture needs a
+  new file name or its own `?v=` for the same reason.
 - `CNAME`: the custom domain for GitHub Pages.
 
 ## DNS (Squarespace, Custom records)
