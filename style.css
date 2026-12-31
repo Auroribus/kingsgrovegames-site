@@ -39,12 +39,7 @@ header {
   padding-bottom: 24px;
 }
 
-.brand {
-  color: var(--text);
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-decoration: none;
-}
+.brand img { display: block; }
 
 nav { display: flex; gap: 20px; }
 nav a { color: var(--muted); text-decoration: none; }

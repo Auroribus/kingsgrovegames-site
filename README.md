@@ -8,6 +8,7 @@ from the root of `main`. Push to `main` and it's live within a minute or two.
   before any build that adds analytics, crash reporting or ads ships.
 - `contact.html`: contact and the Impressum (German law, § 5 DDG).
   The pink `[...]` placeholders still need the real name, address and phone.
+- `img/logo.svg`, `img/icon.svg`, `favicon.ico`: the logo and the tab icon.
 - `CNAME`: the custom domain for GitHub Pages.
 
 ## DNS (Squarespace, Custom records)
