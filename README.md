@@ -3,7 +3,7 @@
 The Kingsgrove Games website: plain HTML and CSS, served by GitHub Pages
 from the root of `main`. Push to `main` and it's live within a minute or two.
 
-- `index.html`: home (TILT, coming to Android)
+- `index.html`: home (Ballicade, coming to Android)
 - `privacy.html`: the privacy policy the Play listing links to. Update it
   before any build that adds analytics, crash reporting or ads ships.
 - `contact.html`: contact and the Impressum (German law, § 5 DDG).

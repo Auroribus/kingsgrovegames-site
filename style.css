@@ -61,7 +61,7 @@ h2 { font-size: 1.25rem; margin: 40px 0 8px; }
 
 .hero .title {
   margin: 0;
-  font-size: clamp(3rem, 14vw, 5.5rem);
+  font-size: clamp(1.75rem, 9vw, 4.75rem);
   font-weight: 800;
   letter-spacing: 0.12em;
   color: var(--accent);
