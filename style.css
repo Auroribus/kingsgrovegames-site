@@ -73,6 +73,8 @@ h2 { font-size: 1.25rem; margin: 40px 0 8px; }
 /* Crestmarch: a fight, with the game's own pictures. --px is one pixel of that art. */
 .scene { --px: 2px; margin-top: 56px; padding: 0; overflow: hidden; }
 .scene p { margin: 0; padding: 16px 24px; }
+.scene .subtitle { padding-bottom: 0; color: #ffd75a; font-size: 1.35rem; font-weight: 700; }
+.scene .subtitle + p { padding-top: 2px; }
 .field {
   position: relative;
   height: calc(192 * var(--px));
